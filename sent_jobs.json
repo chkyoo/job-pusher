@@ -1,99 +1,51 @@
 [
   {
-    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810160",
-    "title": "외국계반도체기업 Manufacturing Engineer(Valve).",
-    "company": "굿커리어",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55810160&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9",
-    "date": "~ 01/08(금)",
-    "career": "경력13년↑",
-    "site_name": "사람인 (Saramin)",
+    "id": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080002176",
+    "title": "반도체유통 중소기업-CEO",
+    "company": "(주)하이잡",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080002176&src=etc*search",
+    "date": "~01.07 (목)",
+    "career": "경력 20년↑",
+    "site_name": "인크루트 (Incruit)",
     "keyword": "반도체",
     "links": {
-      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55810160&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9"
+      "인크루트 (Incruit)": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612080002176&src=etc*search"
     },
-    "first_seen": "2026-12-10",
+    "first_seen": "2026-12-11",
+    "is_new": true,
+    "days_left": 27
+  },
+  {
+    "id": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002870",
+    "title": "네트워크반도체기술영업-반도체유통 솔루션 전문 기업",
+    "company": "드림에이치알",
+    "link": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002870&src=etc*search",
+    "date": "~01.09 (토)",
+    "career": "경력 10년↑",
+    "site_name": "인크루트 (Incruit)",
+    "keyword": "반도체",
+    "links": {
+      "인크루트 (Incruit)": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100002870&src=etc*search"
+    },
+    "first_seen": "2026-12-11",
     "is_new": true,
     "days_left": 29
   },
   {
-    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809864",
-    "title": "네트워크반도체기술영업-반도체유통 솔루션 전문 기업",
-    "company": "(주)드림에이치알",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55809864&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9",
-    "date": "~ 01/09(토)",
-    "career": "경력10년↑",
-    "site_name": "사람인 (Saramin)",
-    "keyword": "반도체",
-    "links": {
-      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55809864&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9"
-    },
-    "first_seen": "2026-12-10",
-    "is_new": true,
-    "days_left": 30
-  },
-  {
-    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722135",
-    "title": "[반도체부품]마케팅 경력직 채용(일본어)",
-    "company": "(주)헤딩써치",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55722135&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=16397125-3aec-4c44-87a2-9e922324e89a",
-    "date": "~ 12/10(목)",
-    "career": "경력12년↑",
-    "site_name": "사람인 (Saramin)",
-    "keyword": "반도체",
-    "links": {
-      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55722135&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=16397125-3aec-4c44-87a2-9e922324e89a"
-    },
-    "first_seen": "2026-12-01",
-    "is_new": false,
-    "days_left": 0
-  },
-  {
-    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668512",
-    "title": "반도체기술개발 부장,임원급",
-    "company": "굿커리어",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668512&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=33938401-38c6-4a9b-8e66-834ee574a89e",
-    "date": "~ 12/10(목)",
-    "career": "경력17년↑",
-    "site_name": "사람인 (Saramin)",
-    "keyword": "반도체",
-    "links": {
-      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668512&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=33938401-38c6-4a9b-8e66-834ee574a89e"
-    },
-    "first_seen": "2026-11-25",
-    "is_new": false,
-    "days_left": 0
-  },
-  {
-    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532392",
-    "title": "[반도체장비 기업] 기술개발 총괄 (부장~임원급) #",
-    "company": "굿커리어",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55532392&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=2929bb61-575e-4bfe-b525-9577b82922f7",
-    "date": "~ 12/10(목)",
-    "career": "경력16년↑",
-    "site_name": "사람인 (Saramin)",
-    "keyword": "반도체",
-    "links": {
-      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55532392&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=2929bb61-575e-4bfe-b525-9577b82922f7"
-    },
-    "first_seen": "2026-11-10",
-    "is_new": false,
-    "days_left": 0
-  },
-  {
-    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55748007",
-    "title": "반도체장비부품 제조 및 생산 총괄 /  8천이상 협의 조정",
-    "company": "탑커리어인사이트",
-    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55748007&location=ts&searchword=%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4&searchType=search&paid_fl=n&search_uuid=938c0dc4-6385-42b4-a56a-78958aab3a35",
-    "date": "~ 12/10(목)",
+    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820450",
+    "title": "[한미반도체] 총무 총괄 채용",
+    "company": "한미반도체㈜",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55820450&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=cd998efe-50e8-4ebf-a4e7-aba759fd613f",
+    "date": "채용시",
     "career": "경력15년↑",
     "site_name": "사람인 (Saramin)",
     "keyword": "반도체",
     "links": {
-      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55748007&location=ts&searchword=%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4&searchType=search&paid_fl=n&search_uuid=938c0dc4-6385-42b4-a56a-78958aab3a35"
+      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55820450&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=cd998efe-50e8-4ebf-a4e7-aba759fd613f"
     },
-    "first_seen": "2026-12-03",
-    "is_new": false,
-    "days_left": 0
+    "first_seen": "2026-12-11",
+    "is_new": true,
+    "days_left": null
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55542406",
@@ -109,7 +61,7 @@
     },
     "first_seen": "2026-11-11",
     "is_new": false,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55678851",
@@ -125,7 +77,7 @@
     },
     "first_seen": "2026-11-27",
     "is_new": false,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55678732",
@@ -141,7 +93,7 @@
     },
     "first_seen": "2026-11-26",
     "is_new": false,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611110000089",
@@ -157,7 +109,7 @@
     },
     "first_seen": "2026-11-15",
     "is_new": false,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55688301",
@@ -173,7 +125,7 @@
     },
     "first_seen": "2026-11-27",
     "is_new": false,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55566443",
@@ -189,7 +141,7 @@
     },
     "first_seen": "2026-11-14",
     "is_new": false,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55696961",
@@ -205,7 +157,7 @@
     },
     "first_seen": "2026-11-28",
     "is_new": false,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699246",
@@ -221,7 +173,7 @@
     },
     "first_seen": "2026-11-29",
     "is_new": false,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721478",
@@ -237,7 +189,7 @@
     },
     "first_seen": "2026-12-01",
     "is_new": false,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699180",
@@ -253,7 +205,7 @@
     },
     "first_seen": "2026-11-29",
     "is_new": false,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717602",
@@ -269,7 +221,7 @@
     },
     "first_seen": "2026-12-01",
     "is_new": false,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735738",
@@ -285,7 +237,7 @@
     },
     "first_seen": "2026-12-02",
     "is_new": false,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735693",
@@ -301,7 +253,7 @@
     },
     "first_seen": "2026-12-02",
     "is_new": false,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735688",
@@ -317,7 +269,7 @@
     },
     "first_seen": "2026-12-02",
     "is_new": false,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735660",
@@ -333,7 +285,7 @@
     },
     "first_seen": "2026-12-02",
     "is_new": false,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735654",
@@ -349,7 +301,7 @@
     },
     "first_seen": "2026-12-02",
     "is_new": false,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735567",
@@ -365,7 +317,7 @@
     },
     "first_seen": "2026-12-02",
     "is_new": false,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55736520",
@@ -381,7 +333,7 @@
     },
     "first_seen": "2026-12-02",
     "is_new": false,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721719",
@@ -397,7 +349,7 @@
     },
     "first_seen": "2026-12-01",
     "is_new": false,
-    "days_left": 8
+    "days_left": 7
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747994",
@@ -413,7 +365,7 @@
     },
     "first_seen": "2026-12-03",
     "is_new": false,
-    "days_left": 8
+    "days_left": 7
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769498",
@@ -429,7 +381,7 @@
     },
     "first_seen": "2026-12-07",
     "is_new": false,
-    "days_left": 8
+    "days_left": 7
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758188",
@@ -445,7 +397,7 @@
     },
     "first_seen": "2026-12-04",
     "is_new": false,
-    "days_left": 9
+    "days_left": 8
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759620",
@@ -461,7 +413,7 @@
     },
     "first_seen": "2026-12-04",
     "is_new": false,
-    "days_left": 9
+    "days_left": 8
   },
   {
     "id": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611190001875",
@@ -477,7 +429,7 @@
     },
     "first_seen": "2026-11-21",
     "is_new": false,
-    "days_left": 9
+    "days_left": 8
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55762844",
@@ -493,7 +445,7 @@
     },
     "first_seen": "2026-12-05",
     "is_new": false,
-    "days_left": 10
+    "days_left": 9
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55636743",
@@ -509,7 +461,7 @@
     },
     "first_seen": "2026-11-21",
     "is_new": false,
-    "days_left": 11
+    "days_left": 10
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55765215",
@@ -525,7 +477,7 @@
     },
     "first_seen": "2026-12-06",
     "is_new": false,
-    "days_left": 11
+    "days_left": 10
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770508",
@@ -541,7 +493,7 @@
     },
     "first_seen": "2026-12-07",
     "is_new": false,
-    "days_left": 12
+    "days_left": 11
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770490",
@@ -557,7 +509,7 @@
     },
     "first_seen": "2026-12-07",
     "is_new": false,
-    "days_left": 12
+    "days_left": 11
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772986",
@@ -573,7 +525,7 @@
     },
     "first_seen": "2026-12-08",
     "is_new": false,
-    "days_left": 12
+    "days_left": 11
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784449",
@@ -589,7 +541,7 @@
     },
     "first_seen": "2026-12-08",
     "is_new": false,
-    "days_left": 13
+    "days_left": 12
   },
   {
     "id": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250001598",
@@ -605,7 +557,7 @@
     },
     "first_seen": "2026-11-27",
     "is_new": false,
-    "days_left": 15
+    "days_left": 14
   },
   {
     "id": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250002765",
@@ -621,7 +573,7 @@
     },
     "first_seen": "2026-11-27",
     "is_new": false,
-    "days_left": 15
+    "days_left": 14
   },
   {
     "id": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270002784",
@@ -631,13 +583,13 @@
     "date": "~12.27 (일)",
     "career": "경력 15년↑",
     "site_name": "인크루트 (Incruit)",
-    "keyword": "반도체, 디스플레이",
+    "keyword": "디스플레이, 반도체",
     "links": {
       "인크루트 (Incruit)": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611270002784&src=etc*search"
     },
     "first_seen": "2026-11-28",
     "is_new": false,
-    "days_left": 17
+    "days_left": 16
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697908",
@@ -653,7 +605,7 @@
     },
     "first_seen": "2026-11-29",
     "is_new": false,
-    "days_left": 18
+    "days_left": 17
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708794",
@@ -669,7 +621,7 @@
     },
     "first_seen": "2026-12-01",
     "is_new": false,
-    "days_left": 20
+    "days_left": 19
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717373",
@@ -685,7 +637,7 @@
     },
     "first_seen": "2026-12-01",
     "is_new": false,
-    "days_left": 20
+    "days_left": 19
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747982",
@@ -701,7 +653,39 @@
     },
     "first_seen": "2026-12-03",
     "is_new": false,
-    "days_left": 23
+    "days_left": 22
+  },
+  {
+    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810160",
+    "title": "외국계반도체기업 Manufacturing Engineer(Valve).",
+    "company": "굿커리어",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55810160&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9",
+    "date": "~ 01/08(금)",
+    "career": "경력13년↑",
+    "site_name": "사람인 (Saramin)",
+    "keyword": "반도체",
+    "links": {
+      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55810160&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9"
+    },
+    "first_seen": "2026-12-10",
+    "is_new": false,
+    "days_left": 28
+  },
+  {
+    "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809864",
+    "title": "네트워크반도체기술영업-반도체유통 솔루션 전문 기업",
+    "company": "(주)드림에이치알",
+    "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55809864&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9",
+    "date": "~ 01/09(토)",
+    "career": "경력10년↑",
+    "site_name": "사람인 (Saramin)",
+    "keyword": "반도체",
+    "links": {
+      "사람인 (Saramin)": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55809864&location=ts&searchword=%EB%B0%98%EB%8F%84%EC%B2%B4&searchType=search&paid_fl=n&search_uuid=eb8ab70a-ee1a-4593-94b4-5b5ac22b53d9"
+    },
+    "first_seen": "2026-12-10",
+    "is_new": false,
+    "days_left": 29
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747597",
@@ -717,7 +701,7 @@
     },
     "first_seen": "2026-12-03",
     "is_new": false,
-    "days_left": 53
+    "days_left": 52
   },
   {
     "id": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55594913",
